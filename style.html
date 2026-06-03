@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>STYLE スタイル｜Hair Doctor ALMA｜滋賀・唐崎の美容室</title>
+<meta name="description" content="Hair Doctor ALMA のヘアスタイル集。メンズ・レディース・カラー・パーマ・美髪ストレートなど、艶のある似合わせスタイルをご紹介。" />
+<link rel="stylesheet" href="assets/style.css" />
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:clamp(40px,5vw,60px)}
+.filter{font-family:var(--f-en);font-size:12.5px;letter-spacing:.18em;padding:10px 22px;border-radius:30px;
+  border:1px solid var(--line);color:var(--ink-soft);cursor:pointer;background:transparent;transition:.35s var(--ease)}
+.filter:hover{border-color:var(--line-neon);color:#fff}
+.filter.on{background:var(--grad);border-color:transparent;color:#fff;box-shadow:var(--glow-m)}
+.gal{columns:4;column-gap:16px}
+.gitem{break-inside:avoid;margin-bottom:16px;position:relative;border-radius:8px;overflow:hidden;border:1px solid var(--line);transition:.45s var(--ease)}
+.gitem img.ph{width:100%;border:0!important;display:block}
+.gitem .meta{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 16px 14px;pointer-events:none;
+  background:linear-gradient(transparent,rgba(8,4,16,.9))}
+.gitem .meta .t{font-family:var(--f-en);font-size:14px;letter-spacing:.12em}
+.gitem .meta .c{font-size:10.5px;letter-spacing:.2em;color:var(--rose)}
+.gitem:hover{border-color:var(--line-neon);box-shadow:var(--glow-p)}
+.gitem:hover img.ph{transform:scale(1.04)}
+.gitem img.ph{transition:transform .6s var(--ease)}
+@media(max-width:980px){.gal{columns:3}}
+@media(max-width:680px){.gal{columns:2}}
+@media(max-width:420px){.gal{columns:1}}
+</style>
+</head>
+<body data-page="style">
+
+<main>
+<section class="page-hero" data-screen-label="STYLE ヒーロー">
+  <div class="crumb"><a href="index.html">HOME</a> ／ <span>STYLE</span></div>
+  <div class="wrap">
+    <span class="eyebrow reveal">Hair Style Collection</span>
+    <h1 class="ttl reveal d1"><span class="tint">STYLE</span></h1>
+    <p class="jp reveal d2">あなたに似合う、艶のある一本を</p>
+    <div class="glowline reveal d2"></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="filters reveal">
+      <button class="filter on">ALL</button>
+      <button class="filter">MEN'S</button>
+      <button class="filter">LADIES</button>
+      <button class="filter">COLOR</button>
+      <button class="filter">PERM</button>
+      <button class="filter">STRAIGHT</button>
+    </div>
+    <div class="gal">
+      <div class="gitem reveal"><img class="ph" style="height:340px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/61/B256350461/B256350461.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">MEN'S</span><br><span class="t">Natural Short</span></span></div>
+      <div class="gitem reveal d1"><img class="ph" style="height:420px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/23/68/B256342368/B256342368.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">LADIES</span><br><span class="t">Beauty Straight</span></span></div>
+      <div class="gitem reveal d2"><img class="ph" style="height:300px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/34/B256350434/B256350434.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">COLOR</span><br><span class="t">3D Highlight</span></span></div>
+      <div class="gitem reveal d3"><img class="ph" style="height:380px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/52/84/B211735284/B211735284.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">PERM</span><br><span class="t">Loose Wave</span></span></div>
+      <div class="gitem reveal"><img class="ph" style="height:300px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/61/B256350461/B256350461.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">MEN'S</span><br><span class="t">Casual Mash</span></span></div>
+      <div class="gitem reveal d1"><img class="ph" style="height:400px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/34/B256350434/B256350434.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">LADIES</span><br><span class="t">Glossy Long</span></span></div>
+      <div class="gitem reveal d2"><img class="ph" style="height:350px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/23/68/B256342368/B256342368.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">STRAIGHT</span><br><span class="t">美髪ストレート</span></span></div>
+      <div class="gitem reveal d3"><img class="ph" style="height:320px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/52/94/B211735294/B211735294.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">COLOR</span><br><span class="t">Ash Beige</span></span></div>
+      <div class="gitem reveal"><img class="ph" style="height:400px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/61/B256350461/B256350461.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">MEN'S</span><br><span class="t">Two Block</span></span></div>
+      <div class="gitem reveal d1"><img class="ph" style="height:330px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/34/B256350434/B256350434.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">LADIES</span><br><span class="t">Layer Bob</span></span></div>
+      <div class="gitem reveal d2"><img class="ph" style="height:380px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/53/35/B211735335/B211735335.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">PERM</span><br><span class="t">Spiral Perm</span></span></div>
+      <div class="gitem reveal d3"><img class="ph" style="height:310px" src="https://imgbp.hotp.jp/CSP/IMG_SRC/46/88/B256354688/B256354688.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 写真" decoding="async" /><span class="meta"><span class="c">COLOR</span><br><span class="t">Lavender</span></span></div>
+    </div>
+    <div style="text-align:center;margin-top:clamp(50px,7vw,80px)" class="reveal">
+      <a class="btn solid" href="https://beauty.hotpepper.jp/CSP/bt/reserve/?storeId=H000561752" target="_blank" rel="noopener">このスタイルで予約する <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script>
+/* style filter (visual only) */
+document.querySelectorAll('.filter').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.filter').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+  });
+});
+</script>
+</body>
+</html>

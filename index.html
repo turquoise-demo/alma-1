@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hair Doctor ALMA｜滋賀・唐崎の美容室｜ヘアドクターアルマ</title>
+<meta name="description" content="滋賀県大津市・唐崎の美容室 Hair Doctor ALMA（ヘアドクターアルマ）。健康な髪から、美しいヘアスタイルが生まれる――ダメージレスにこだわり、髪と頭皮に優しい薬剤で“キレイ”と“オシャレ”を創るサロン。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="assets/style.css" />
+<style>
+/* ---------- TOP page only ---------- */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;display:flex;align-items:center;padding-top:84px}
+.hero-slider{position:absolute;inset:0;z-index:0}
+.hslide{position:absolute;inset:0;opacity:0;transition:opacity 1.4s var(--ease);transform:scale(1.06);transition:opacity 1.4s var(--ease),transform 7s linear}
+.hslide.on{opacity:1;transform:scale(1)}
+.hslide img.ph{position:absolute;inset:0;width:100%;height:100%;border:0!important}
+.hero-veil{position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(8,4,16,.55) 0%,rgba(8,4,16,.18) 32%,rgba(8,4,16,.35) 62%,rgba(8,4,16,.92) 100%),
+    radial-gradient(70vw 70vh at 20% 50%,rgba(123,45,255,.28),transparent 60%),
+    radial-gradient(60vw 60vh at 95% 20%,rgba(255,45,142,.2),transparent 55%);}
+.hero-veil::after{content:"";position:absolute;inset:0;mix-blend-mode:overlay;opacity:.5;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 4px)}
+.hero-inner{position:relative;z-index:2;width:min(var(--maxw),92vw);margin-inline:auto;pointer-events:none}
+.hero-inner a,.hero-inner button{pointer-events:auto}
+.hero-kicker{display:inline-flex;align-items:center;gap:13px;font-size:11.5px;letter-spacing:.4em;
+  color:var(--rose);margin-bottom:26px;font-weight:500}
+.hero-kicker::before{content:"";width:42px;height:1px;background:linear-gradient(90deg,transparent,var(--rose))}
+.hero h1{font-family:var(--f-en);font-weight:400;letter-spacing:.04em;line-height:.9;
+  font-size:clamp(68px,15vw,184px);text-shadow:0 0 60px rgba(177,77,255,.35)}
+.hero h1 .a{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero .jp-lead{font-family:var(--f-min);font-weight:500;margin-top:30px;
+  font-size:clamp(17px,2.5vw,30px);line-height:1.85;letter-spacing:.16em;color:#fff;max-width:24ch;text-wrap:balance}
+.hero .jp-lead em{font-style:normal;color:var(--magenta-2);text-shadow:var(--glow-m)}
+.hero .sub{margin-top:18px;color:var(--ink-soft);font-size:14px;letter-spacing:.2em;max-width:40ch;line-height:2}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px}
+.scroll-ind{position:absolute;left:50%;bottom:26px;z-index:3;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--ink-dim);
+  font-family:var(--f-en);font-size:10px;letter-spacing:.3em}
+.scroll-ind .bar{width:1px;height:54px;background:linear-gradient(var(--magenta),transparent);position:relative;overflow:hidden}
+.scroll-ind .bar::after{content:"";position:absolute;left:0;top:-50%;width:100%;height:50%;background:#fff;box-shadow:0 0 10px #fff;animation:sdn 2.2s var(--ease) infinite}
+@keyframes sdn{0%{top:-50%}60%,100%{top:100%}}
+.hero-dots{position:absolute;right:clamp(20px,4vw,46px);bottom:30px;z-index:3;display:flex;gap:10px}
+.hdot{width:9px;height:9px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:transparent;cursor:pointer;padding:0;transition:.35s}
+.hdot.on{background:var(--magenta);border-color:transparent;box-shadow:var(--glow-m);transform:scale(1.2)}
+
+/* concept */
+.concept{position:relative}
+.concept-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,5vw,80px);align-items:center}
+.concept-figure{position:relative}
+.concept-figure img.ph{width:100%;height:clamp(380px,46vw,560px);border-radius:6px}
+.concept-figure .badge{position:absolute;right:-22px;bottom:-22px;width:clamp(120px,15vw,164px);height:clamp(120px,15vw,164px);
+  border-radius:50%;display:grid;place-items:center;text-align:center;line-height:1.5;
+  background:radial-gradient(circle at 35% 30%,#1a0d2b,#0c0617);border:1px solid var(--line-neon);
+  box-shadow:var(--glow-p);font-family:var(--f-min);font-size:12px;letter-spacing:.2em;color:var(--ink-soft)}
+.concept-figure .badge b{display:block;font-family:var(--f-en);font-size:34px;color:transparent;background:var(--grad);-webkit-background-clip:text;background-clip:text;letter-spacing:.04em}
+.concept-figure .frameline{position:absolute;inset:-12px;border:1px solid var(--line-neon);border-radius:10px;z-index:-1;opacity:.5}
+.concept-copy h3{font-family:var(--f-min);font-weight:600;font-size:clamp(23px,3vw,36px);line-height:1.7;letter-spacing:.08em;margin-bottom:26px}
+.concept-copy h3 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.concept-copy p{color:var(--ink-soft);font-size:15px;line-height:2.15;margin-bottom:18px;text-wrap:pretty}
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px}
+.pillar{padding:20px 20px;border:1px solid var(--line);border-radius:8px;background:var(--panel);
+  backdrop-filter:blur(6px);transition:.4s var(--ease)}
+.pillar:hover{border-color:var(--line-neon);box-shadow:var(--glow-p);transform:translateY(-4px)}
+.pillar .n{font-family:var(--f-en);font-size:12px;color:var(--magenta-2);letter-spacing:.2em}
+.pillar h4{font-family:var(--f-min);font-size:16px;margin:8px 0 6px;letter-spacing:.06em}
+.pillar p{font-size:12.5px;color:var(--ink-dim);line-height:1.85;margin:0}
+
+/* style preview */
+.style-sec{background:linear-gradient(180deg,transparent,rgba(22,13,36,.5),transparent)}
+.style-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:14px}
+.scard{position:relative;border-radius:6px;overflow:hidden;border:1px solid var(--line);transition:.45s var(--ease)}
+.scard img.ph{width:100%;height:100%;min-height:230px;border:0!important}
+.scard.tall{grid-row:span 2}
+.scard.tall img.ph{min-height:474px}
+.scard .cap{position:absolute;left:14px;bottom:12px;z-index:2;pointer-events:none}
+.scard .cap .t{font-family:var(--f-en);font-size:14px;letter-spacing:.16em}
+.scard .cap .s{font-size:10.5px;color:var(--rose);letter-spacing:.18em}
+.scard::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,transparent 45%,rgba(8,4,16,.85));opacity:.85;transition:.45s}
+.scard:hover{border-color:var(--line-neon);box-shadow:var(--glow-p)}
+
+/* menu preview */
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:42px}
+.mcard{padding:30px 28px;border:1px solid var(--line);border-radius:10px;background:var(--panel);
+  backdrop-filter:blur(6px);position:relative;overflow:hidden;transition:.4s var(--ease)}
+.mcard::before{content:"";position:absolute;left:0;top:0;width:100%;height:2px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.mcard:hover{transform:translateY(-5px);border-color:var(--line-neon);box-shadow:var(--glow-p)}
+.mcard:hover::before{transform:scaleX(1)}
+.mcard .ico{font-family:var(--f-en);font-size:13px;color:var(--magenta-2);letter-spacing:.22em}
+.mcard h4{font-family:var(--f-min);font-size:20px;margin:12px 0 4px;letter-spacing:.08em}
+.mcard .price{font-family:var(--f-en);font-size:30px;color:#fff;letter-spacing:.02em;margin-top:14px}
+.mcard .price small{font-size:14px;color:var(--ink-dim)}
+.mcard p{font-size:12.5px;color:var(--ink-dim);line-height:1.85;margin-top:10px}
+
+/* staff preview */
+.staff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pcard{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);transition:.45s var(--ease)}
+.pcard img.ph{width:100%;height:340px;border:0!important;border-radius:0!important}
+.pcard .body{padding:22px 22px 26px}
+.pcard .role{font-family:var(--f-en);font-size:11px;letter-spacing:.22em;color:var(--rose)}
+.pcard h4{font-family:var(--f-min);font-size:22px;margin:8px 0 2px;letter-spacing:.1em}
+.pcard .romaji{font-family:var(--f-en);font-size:12px;color:var(--ink-dim);letter-spacing:.2em}
+.pcard p{font-size:12.5px;color:var(--ink-dim);margin-top:14px;line-height:1.9}
+.pcard:hover{transform:translateY(-6px);border-color:var(--line-neon);box-shadow:var(--glow-p)}
+
+/* access band */
+.access{position:relative}
+.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,4vw,64px);align-items:stretch}
+.access-map{position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--line-neon);min-height:420px;box-shadow:var(--glow-p)}
+.access-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(190deg) saturate(.7) contrast(.95)}
+.access-info{display:flex;flex-direction:column;justify-content:center}
+.info-row{display:flex;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.info-row dt{font-family:var(--f-en);font-size:12px;letter-spacing:.2em;color:var(--magenta-2);width:108px;flex:none;padding-top:3px}
+.info-row dd{color:var(--ink-soft);font-size:14px;line-height:1.95}
+.info-row dd .tel{font-family:var(--f-en);font-size:26px;color:#fff;letter-spacing:.06em}
+.access-info .btn{margin-top:30px;align-self:flex-start}
+
+/* recruit + insta split */
+.split2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.promo{position:relative;border-radius:12px;overflow:hidden;min-height:380px;display:flex;align-items:flex-end;border:1px solid var(--line)}
+.promo img.ph{position:absolute;inset:0;width:100%;height:100%;border:0!important;z-index:0}
+.promo .veil{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(120deg,rgba(8,4,16,.9),rgba(8,4,16,.35) 60%,transparent)}
+.promo .c{position:relative;z-index:2;padding:38px}
+.promo .eyebrow{margin-bottom:14px}
+.promo h3{font-family:var(--f-en);font-size:clamp(34px,5vw,56px);line-height:1;letter-spacing:.04em}
+.promo h3 .tint{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.promo p{color:var(--ink-soft);font-size:13.5px;margin:14px 0 22px;max-width:34ch;line-height:1.95}
+.insta-tag{display:inline-flex;align-items:center;gap:10px}
+
+/* reviews */
+.rev-top{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(24px,5vw,60px);margin-bottom:clamp(34px,4vw,50px)}
+.rev-score{display:flex;align-items:baseline;gap:14px}
+.rev-score .big{font-family:var(--f-en);font-size:clamp(56px,9vw,92px);line-height:.9;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.rev-score .of{font-family:var(--f-en);font-size:18px;color:var(--ink-dim)}
+.rev-score .stars{color:var(--magenta-2);letter-spacing:3px;font-size:18px;text-shadow:var(--glow-m)}
+.rev-score .cnt{font-size:12px;color:var(--ink-dim);letter-spacing:.14em;margin-top:4px}
+.rev-bars{display:grid;gap:8px;min-width:230px;flex:1}
+.rev-bar{display:grid;grid-template-columns:96px 1fr 34px;gap:12px;align-items:center;font-size:11.5px;color:var(--ink-dim);letter-spacing:.12em}
+.rev-bar .track{height:5px;border-radius:5px;background:rgba(255,255,255,.1);overflow:hidden}
+.rev-bar .fill{height:100%;background:var(--grad);box-shadow:var(--glow-m);border-radius:5px}
+.rev-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 18px;
+  scrollbar-width:thin;scrollbar-color:var(--purple) transparent;-webkit-overflow-scrolling:touch}
+.rev-track::-webkit-scrollbar{height:6px}
+.rev-track::-webkit-scrollbar-thumb{background:var(--line-neon);border-radius:6px}
+.rcard{min-width:min(82vw,330px);max-width:330px;scroll-snap-align:start;flex:none;
+  padding:26px 24px;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+  backdrop-filter:blur(6px);display:flex;flex-direction:column;transition:.4s var(--ease)}
+.rcard:hover{border-color:var(--line-neon);box-shadow:var(--glow-p)}
+.rcard .rs{color:var(--magenta-2);letter-spacing:2px;font-size:14px;text-shadow:var(--glow-m)}
+.rcard .rt{font-family:var(--f-min);font-size:14.5px;line-height:1.95;margin:14px 0 16px;color:var(--ink-soft);flex:1;text-wrap:pretty}
+.rcard .rm{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.rcard .rm span{font-size:10.5px;letter-spacing:.08em;padding:4px 10px;border-radius:20px;border:1px solid var(--line-neon);color:var(--ink-soft)}
+.rcard .rf{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:13px;font-size:11.5px;color:var(--ink-dim)}
+.rcard .rf .who{color:var(--ink-soft);letter-spacing:.06em;display:flex;align-items:center;gap:9px}
+.rcard .av{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid var(--line-neon);box-shadow:var(--glow-p);flex:none}
+
+@media (max-width:980px){
+  .concept-grid{grid-template-columns:1fr}
+  .style-grid{grid-template-columns:repeat(2,1fr)}
+  .scard.tall{grid-row:span 1}.scard.tall img.ph{min-height:230px}
+  .menu-grid,.staff-grid{grid-template-columns:1fr 1fr}
+  .access-grid,.split2{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .style-grid{grid-template-columns:1fr 1fr}.menu-grid,.staff-grid{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr}
+  .info-row{flex-direction:column;gap:4px}
+}
+</style>
+</head>
+<body data-page="top">
+
+<!-- ===== Hero ===== -->
+<section class="hero" data-screen-label="メインビジュアル">
+  <div class="hero-slider" data-slider>
+    <div class="hslide on"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/52/84/B211735284/B211735284.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="メインビジュアル①（店内・施術風景）" decoding="async" /></div>
+    <div class="hslide"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/52/94/B211735294/B211735294.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="メインビジュアル②（スタイル写真）" decoding="async" /></div>
+    <div class="hslide"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/53/35/B211735335/B211735335.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="メインビジュアル③（サロン外観）" decoding="async" /></div>
+  </div>
+  <div class="hero-veil"></div>
+  <div class="hero-inner">
+    <span class="hero-kicker">SHIGA ・ KARASAKI　HAIR SALON</span>
+    <h1><span class="a">ALMA</span></h1>
+    <p class="jp-lead">健康な髪から、<br><em>美しい</em>が生まれる。</p>
+    <p class="sub">ダメージレスにこだわり、髪と頭皮に優しい薬剤を厳選。あなたの“キレイ”と“オシャレ”を創る、第二の我が家のようなサロン。</p>
+    <div class="hero-cta">
+      <a class="btn solid" href="https://beauty.hotpepper.jp/CSP/bt/reserve/?storeId=H000561752" target="_blank" rel="noopener">ご予約はこちら <span class="ar">→</span></a>
+      <a class="btn" href="#concept">CONCEPT <span class="ar">→</span></a>
+    </div>
+  </div>
+  <div class="scroll-ind"><span>SCROLL</span><span class="bar"></span></div>
+  <div class="hero-dots" data-slider-dots></div>
+</section>
+
+<!-- ===== Concept ===== -->
+<section class="sec concept" id="concept" data-screen-label="コンセプト">
+  <div class="wrap">
+    <div class="concept-grid">
+      <div class="concept-figure reveal">
+        <span class="frameline"></span>
+        <img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/46/88/B256354688/B256354688.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="コンセプト写真（店内 / こだわりの薬剤など）" decoding="async" />
+        <div class="badge">創る<b>quality</b>美しさ</div>
+      </div>
+      <div class="concept-copy">
+        <span class="eyebrow reveal">Concept</span>
+        <h3 class="reveal d1">髪と頭皮に、<span class="g">やさしい</span>を。<br>確かな技術で、毎日をもっと自分らしく。</h3>
+        <p class="reveal d2">Hair Doctor ALMA は、滋賀・唐崎にある全4席の小さなサロン。使用するカラー剤・パーマ剤は、髪と頭皮に優しいこだわりの薬剤を厳選しています。</p>
+        <p class="reveal d3">お一人おひとりの髪質やお悩みに合わせた丁寧なカウンセリングで、ダメージを最小限に。再現性が高く“もちのいい”スタイルを、落ち着いた上質な空間でお届けします。</p>
+        <div class="pillars">
+          <div class="pillar reveal d2"><span class="n">01</span><h4>ダメージレス</h4><p>髪と頭皮に優しい厳選薬剤で、艶のある美髪へ。</p></div>
+          <div class="pillar reveal d3"><span class="n">02</span><h4>似合わせカット</h4><p>骨格に合わせ、もちと再現性のあるカットを。</p></div>
+          <div class="pillar reveal d4"><span class="n">03</span><h4>美髪ストレート</h4><p>長年のクセも、自然で艶やかな髪質改善を。</p></div>
+          <div class="pillar reveal d5"><span class="n">04</span><h4>寛ぎの空間</h4><p>白を基調とした、少人数のプライベートサロン。</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Style ===== -->
+<section class="sec style-sec" data-screen-label="スタイル">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow reveal">Hair Style</span>
+      <h2 class="sec-title reveal d1"><span class="tint">STYLE</span></h2>
+      <p class="sec-sub reveal d2">あなたに似合う、艶のある一本を</p>
+    </div>
+    <div class="style-grid">
+      <div class="scard tall reveal"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/61/B256350461/B256350461.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 01" decoding="async" /><span class="cap"><span class="t">Natural Short</span><br><span class="s">MEN'S</span></span></div>
+      <div class="scard reveal d1"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/23/68/B256342368/B256342368.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 02" decoding="async" /><span class="cap"><span class="t">Beauty Straight</span><br><span class="s">LADIES</span></span></div>
+      <div class="scard reveal d2"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/34/B256350434/B256350434.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 03" decoding="async" /><span class="cap"><span class="t">3D Color</span><br><span class="s">COLOR</span></span></div>
+      <div class="scard tall reveal d3"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/52/84/B211735284/B211735284.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 04" decoding="async" /><span class="cap"><span class="t">Loose Perm</span><br><span class="s">PERM</span></span></div>
+      <div class="scard reveal d2"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/61/B256350461/B256350461.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 05" decoding="async" /><span class="cap"><span class="t">Casual Mens</span><br><span class="s">MEN'S</span></span></div>
+      <div class="scard reveal d3"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/34/B256350434/B256350434.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="STYLE 06" decoding="async" /><span class="cap"><span class="t">Glossy Long</span><br><span class="s">LADIES</span></span></div>
+    </div>
+    <div style="text-align:center;margin-top:48px" class="reveal"><a class="btn" href="style.html">スタイルをもっと見る <span class="ar">→</span></a></div>
+  </div>
+</section>
+
+<!-- ===== Menu ===== -->
+<section class="sec" data-screen-label="メニュー">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow reveal">Price Menu</span>
+      <h2 class="sec-title reveal d1"><span class="tint">MENU</span></h2>
+      <p class="sec-lead reveal d2">シャンプー＆ブロー込み。すべて税込価格です。お一人おひとりに合わせた、こだわりのメニューをご用意しています。</p>
+    </div>
+    <div class="menu-grid">
+      <div class="mcard reveal"><span class="ico">CUT</span><h4>カット</h4><div class="price">¥4,400<small>〜</small></div><p>シャンプー＆ブロー込／オーナー指名 +¥1,100。骨格に合わせた似合わせカット。</p></div>
+      <div class="mcard reveal d1"><span class="ico">COLOR</span><h4>カラー</h4><div class="price">¥7,260<small>〜</small></div><p>3Dカラー ¥6,600〜／リタッチ ¥7,150。髪に優しい厳選薬剤を使用。</p></div>
+      <div class="mcard reveal d2"><span class="ico">PERM</span><h4>パーマ</h4><div class="price">¥7,150<small>〜</small></div><p>ポイントパーマ ¥6,600〜／炭酸パーマ +¥1,100。ダメージを抑えた美しいカール。</p></div>
+      <div class="mcard reveal"><span class="ico">STRAIGHT</span><h4>縮毛矯正</h4><div class="price">¥15,620<small>〜</small></div><p>美髪ストレート＋髪質改善 ¥22,000。自然で艶やかな仕上がり。</p></div>
+      <div class="mcard reveal d1"><span class="ico">SPA</span><h4>ヘッドスパ</h4><div class="price">¥3,300<small>〜</small></div><p>マイクロファインバブル頭皮クレンジング／リラクゼーションスパ ¥3,850。</p></div>
+      <div class="mcard reveal d2"><span class="ico">TREATMENT</span><h4>トリートメント</h4><div class="price">¥2,200<small>〜</small></div><p>オッジィオット スペシャルケア ¥5,500。潤いとダメージ補修に特化。</p></div>
+    </div>
+    <div style="text-align:center" class="reveal"><a class="btn" href="menu.html">料金表をすべて見る <span class="ar">→</span></a></div>
+  </div>
+</section>
+
+<!-- ===== Staff ===== -->
+<section class="sec style-sec" data-screen-label="スタッフ">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow reveal">Our Stylists</span>
+      <h2 class="sec-title reveal d1"><span class="tint">STAFF</span></h2>
+      <p class="sec-sub reveal d2">髪のドクターが、あなたの“なりたい”に寄り添う</p>
+    </div>
+    <div class="staff-grid">
+      <div class="pcard reveal"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/27/50/B211732750/B211732750.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="野村 一貴" decoding="async" /><div class="body"><span class="role">OWNER / STYLIST</span><h4>野村 一貴</h4><span class="romaji">NOMURA KAZUKI</span><p>美容歴20年以上。カット指名No.1。骨格に合わせた、もちの良い似合わせカットが得意です。</p></div></div>
+      <div class="pcard reveal d1"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/24/78/B211732478/B211732478.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="野村 由里奈" decoding="async" /><div class="body"><span class="role">CHIEF / STYLIST</span><h4>野村 由里奈</h4><span class="romaji">NOMURA YURINA</span><p>美髪に特化したママ美容師。美髪ストレートからデザインカラーまで、お客様に合わせてご提案します。</p></div></div>
+      <div class="pcard reveal d2"><img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/12/51/B206351251/B206351251.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="中村 公平" decoding="async" /><div class="body"><span class="role">STYLIST</span><h4>中村 公平</h4><span class="romaji">NAKAMURA KOHEI</span><p>美容歴8年。メンズ大得意◎。刈り上げ・フェード・各種パーマが得意。<small style="color:var(--ink-faint)">※メンズのみ受付</small></p></div></div>
+      <div class="pcard reveal d3"><img class="ph" src="https://alma-hair.com/wp-content/uploads/2025/05/IMG_0652-e1746174691366-768x845.jpeg" alt="小林 佳代" decoding="async" /><div class="body"><span class="role">ASSISTANT</span><h4>小林 佳代</h4><span class="romaji">KOBAYASHI KAYO</span><p>美容歴5年。シャンプーとスパが得意なママさん美容師。心を込めてお迎えします。</p></div></div>
+    </div>
+    <div style="text-align:center;margin-top:48px" class="reveal"><a class="btn" href="staff.html">スタッフ紹介を見る <span class="ar">→</span></a></div>
+  </div>
+</section>
+
+<!-- ===== Access ===== -->
+<section class="sec access" data-screen-label="アクセス">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow reveal">Salon / Access</span>
+      <h2 class="sec-title reveal d1"><span class="tint">SALON</span></h2>
+    </div>
+    <div class="access-grid">
+      <div class="access-map reveal">
+        <iframe src="https://www.google.com/maps?q=%E6%BB%8B%E8%B3%80%E7%9C%8C%E5%A4%A7%E6%B4%A5%E5%B8%82%E9%9A%9B%E5%B7%9D4-14-20&output=embed" title="ALMA 地図"></iframe>
+      </div>
+      <div class="access-info">
+        <dl>
+          <div class="info-row"><dt>ADDRESS</dt><dd>〒520-0025<br>滋賀県大津市際川4丁目14番20号B</dd></div>
+          <div class="info-row"><dt>ACCESS</dt><dd>JR湖西線「唐崎駅」より徒歩7分／駐車場あり</dd></div>
+          <div class="info-row"><dt>OPEN</dt><dd>平日 9:00–19:00（カラー・パーマ –18:00）<br>土日祝 8:00–17:00（カラー・パーマ –16:00）</dd></div>
+          <div class="info-row"><dt>CLOSED</dt><dd>月曜日／他不定休</dd></div>
+          <div class="info-row"><dt>TEL</dt><dd><a class="tel" href="tel:0775780081">077-578-0081</a></dd></div>
+        </dl>
+        <a class="btn solid reveal" href="https://beauty.hotpepper.jp/CSP/bt/reserve/?storeId=H000561752" target="_blank" rel="noopener">WEB予約 <span class="ar">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Recruit + Instagram ===== -->
+<section class="sec" data-screen-label="リクルート・SNS">
+  <div class="wrap">
+    <div class="split2">
+      <div class="promo reveal">
+        <img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/46/88/B256354688/B256354688.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="RECRUIT 写真" decoding="async" />
+        <div class="veil"></div>
+        <div class="c">
+          <span class="eyebrow">Recruit</span>
+          <h3><span class="tint">JOIN US</span></h3>
+          <p>ALMAでは一緒に働く仲間を募集しています。技術にこだわり、お客様に寄り添える美容師を目指しませんか。</p>
+          <a class="btn" href="recruit.html">採用情報を見る <span class="ar">→</span></a>
+        </div>
+      </div>
+      <div class="promo reveal d1">
+        <img class="ph" src="https://imgbp.hotp.jp/CSP/IMG_SRC/04/34/B256350434/B256350434.jpg?impolicy=HPB_policy_default&w=900&h=1100" alt="Instagram 写真" decoding="async" />
+        <div class="veil"></div>
+        <div class="c">
+          <span class="eyebrow">Our SNS</span>
+          <h3><span class="tint">@alma</span></h3>
+          <p>最新のスタイルやサロンの日常をInstagramで発信中。ぜひフォローしてください。</p>
+          <a class="btn insta-tag" href="https://www.instagram.com/owner.alma/" target="_blank" rel="noopener">Instagramを見る <span class="ar">→</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== Reviews ===== -->
+<section class="sec style-sec" id="reviews" data-screen-label="口コミ">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow reveal">Customer Reviews</span>
+      <h2 class="sec-title reveal d1"><span class="tint">REVIEWS</span></h2>
+      <p class="sec-sub reveal d2">HOT PEPPER Beauty 口コミ評価</p>
+    </div>
+
+    <div class="rev-top reveal">
+      <div class="rev-score">
+        <span class="big">5.00</span>
+        <div>
+          <div class="stars">★★★★★</div>
+          <div class="of" style="font-size:13px">/ 5.0</div>
+          <div class="cnt">44件の口コミ</div>
+        </div>
+      </div>
+      <div class="rev-bars">
+        <div class="rev-bar"><span>技術・仕上がり</span><span class="track"><span class="fill" style="width:100%"></span></span><span>5.0</span></div>
+        <div class="rev-bar"><span>雰囲気</span><span class="track"><span class="fill" style="width:98%"></span></span><span>4.9</span></div>
+        <div class="rev-bar"><span>接客サービス</span><span class="track"><span class="fill" style="width:98%"></span></span><span>4.9</span></div>
+        <div class="rev-bar"><span>メニュー・料金</span><span class="track"><span class="fill" style="width:96%"></span></span><span>4.8</span></div>
+      </div>
+    </div>
+
+    <div class="rev-track reveal d1">
+      <div class="rcard">
+        <span class="rs">★★★★★</span>
+        <p class="rt">大阪・心斎橋で長年、1万人もの髪を染めてこられた実績の方にカラーをお願いしています。いつも想定どおりの色に仕上げてもらえて本当に助かっています。私のキャラクター作りに、このカラーは欠かせません！</p>
+        <div class="rm"><span>カラー</span><span>指名</span></div>
+        <div class="rf"><span class="who"><img class="av" src="assets/reviews/teppan.png" alt="DO TEPPANさん" decoding="async" />DO TEPPANさん・男性</span><span>2026.6</span></div>
+      </div>
+      <div class="rcard">
+        <span class="rs">★★★★★</span>
+        <p class="rt">とても丁寧にカットして頂けました。仕上がりは嫁さんも気にいってくれて、大変満足しています。また利用させて頂きたいです。</p>
+        <div class="rm"><span>カット</span><span>その他</span></div>
+        <div class="rf"><span class="who">トミーさん・男性40代</span><span>2025.8</span></div>
+      </div>
+      <div class="rcard">
+        <span class="rs">★★★★★</span>
+        <p class="rt">染めた後の髪の毛がツヤツヤ仕上がるところと、色落ちしてもいい色なので毎回お任せしています。白髪も上手に染めていただけます。</p>
+        <div class="rm"><span>カット</span><span>カラー</span></div>
+        <div class="rf"><span class="who">ゆきちさん・女性30代</span><span>2026.5</span></div>
+      </div>
+      <div class="rcard">
+        <span class="rs">★★★★★</span>
+        <p class="rt">美髪ストレートのツヤツヤが1年もちます！クセ毛で悩んでいましたが、憧れのサラサラを手に入れられて価値ありです。巻き髪もきれいに。</p>
+        <div class="rm"><span>縮毛矯正</span><span>トリートメント</span></div>
+        <div class="rf"><span class="who">ゆきちさん・女性30代</span><span>2025.9</span></div>
+      </div>
+      <div class="rcard">
+        <span class="rs">★★★★★</span>
+        <p class="rt">丁寧かつ気さくな接客でとても印象が良かったです。いろいろと提案もしてくれ、カットもパーマも本当に満足のいく仕上がりに。</p>
+        <div class="rm"><span>カット</span><span>パーマ</span></div>
+        <div class="rf"><span class="who">ともさん・男性40代</span><span>2026.3</span></div>
+      </div>
+      <div class="rcard">
+        <span class="rs">★★★★★</span>
+        <p class="rt">今回もかわいくして頂きとても嬉しかったです。会う人みんな可愛いと言って貰えてます。またよろしくお願いします。</p>
+        <div class="rm"><span>カット</span></div>
+        <div class="rf"><span class="who">ぴなっちさん・女性40代</span><span>2025.7</span></div>
+      </div>
+      <div class="rcard">
+        <span class="rs">★★★★★</span>
+        <p class="rt">担当スタイリストさんもみなさんいつもニコニコで優しく癒されます。私のオアシスです！髪もいつも綺麗にしていただきありがとうございます。</p>
+        <div class="rm"><span>ヘッドスパ</span><span>その他</span></div>
+        <div class="rf"><span class="who">さとえさん・女性</span><span>2024.11</span></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px" class="reveal">
+      <a class="btn" href="https://beauty.hotpepper.jp/slnH000561752/review/" target="_blank" rel="noopener">口コミをもっと見る <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
